@@ -1,37 +1,63 @@
 {
-  "generated_at_utc": "2026-11-17T17:00:27+00:00",
+  "generated_at_utc": "2026-11-24T03:05:35+00:00",
   "mode": "enforce",
+  "output_guards": {
+    "membership_metric": "directional_turnover_v2",
+    "block": {
+      "previous_count": 9101,
+      "current_count": 10838,
+      "added": 4692,
+      "removed": 2955,
+      "added_ratio": 0.43292120317401733,
+      "removed_ratio": 0.3246895945500494,
+      "limit": 0.45
+    },
+    "monitor": {
+      "previous_count": 98769,
+      "current_count": 104700,
+      "added": 29257,
+      "removed": 23326,
+      "added_ratio": 0.2794364851957975,
+      "removed_ratio": 0.23616721845923316,
+      "limit": 0.5
+    }
+  },
   "sources": {
-    "abuseipdb": 101971,
+    "abuseipdb": 111376,
     "cinsscorecom": 15000
   },
   "invalid_entries": {
     "abuseipdb": 0,
     "cinsscorecom": 0
   },
-  "total_unique_ipv4": 107870,
-  "intersection": 9101,
-  "block_candidates": 9101,
-  "published_block": 9101,
-  "published_monitor": 98769,
+  "total_unique_ipv4": 115538,
+  "intersection": 10838,
+  "block_candidates": 10838,
+  "published_block": 10838,
+  "published_monitor": 104700,
   "excluded_by_manual_approval": 0,
-  "added_to_block_vs_previous": 968,
-  "removed_from_block_vs_previous": 1759,
+  "added_to_block_vs_previous": 4692,
+  "removed_from_block_vs_previous": 2955,
   "ai_reviewed": 500,
   "ai_review_error": false,
+  "ai_proposals": {
+    "checkpoint_reused": 0,
+    "model_reviewed": 500,
+    "timeout_retries": 0
+  },
   "ai_automation_enabled": true,
   "incremental_enabled": true,
   "incremental": {
     "bootstrap_baseline": false,
-    "review_budget_day": "2026-11-18",
+    "review_budget_day": "2026-11-24",
     "review_budget_used_before": 0,
-    "new_ips": 3526,
-    "changed_feed_membership": 2691,
+    "new_ips": 28814,
+    "changed_feed_membership": 5923,
     "new_c2": 0,
     "expired_cache": 0,
-    "pending_before_review": 6217,
+    "pending_before_review": 36260,
     "selected_today": 500,
-    "deferred_after_review": 5717
+    "deferred_after_review": 35760
   },
   "ai_cached_decisions_reapplied": 0,
   "ai_auto_promoted_to_block": 0,
@@ -46,19 +72,18 @@
     "failed": 0,
     "not_enriched": 450
   },
-  "shared_infrastructure_review_targets": 1,
-  "embedded_asn_annotations": 95227,
+  "shared_infrastructure_review_targets": 5,
+  "embedded_asn_annotations": 104380,
   "embedded_provider_tiers": {
-    "cloud_hosting": 22693,
-    "mixed_services": 5188,
-    "shared_cdn": 1131
+    "cloud_hosting": 24164,
+    "mixed_services": 5256,
+    "shared_cdn": 1233
   },
   "overlap_provider_tiers": {
-    "cloud_hosting": 3148,
-    "mixed_services": 1523,
-    "shared_cdn": 7
+    "cloud_hosting": 4731,
+    "mixed_services": 1720
   },
-  "verified_shared_cdn_candidates": 0,
+  "verified_shared_cdn_candidates": 5,
   "shared_infrastructure_downgraded_to_monitor": 0,
   "safety_note": "AI changes require independent evidence and bounded policy; no ASN-wide allowlisting"
 }
