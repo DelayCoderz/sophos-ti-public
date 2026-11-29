@@ -1,43 +1,43 @@
 {
-  "generated_at_utc": "2026-11-28T17:00:28+00:00",
+  "generated_at_utc": "2026-11-29T17:00:28+00:00",
   "mode": "enforce",
   "output_guards": {
     "membership_metric": "directional_turnover_v2",
     "block": {
-      "previous_count": 9823,
-      "current_count": 9430,
-      "added": 1865,
-      "removed": 2258,
-      "added_ratio": 0.1977730646871686,
-      "removed_ratio": 0.22986867555736537,
+      "previous_count": 9430,
+      "current_count": 8081,
+      "added": 2153,
+      "removed": 3502,
+      "added_ratio": 0.26642742234871925,
+      "removed_ratio": 0.3713679745493107,
       "limit": 0.45
     },
     "monitor": {
-      "previous_count": 111456,
-      "current_count": 112871,
-      "added": 9013,
-      "removed": 7598,
-      "added_ratio": 0.07985222067670172,
-      "removed_ratio": 0.06817039908125179,
+      "previous_count": 112871,
+      "current_count": 116046,
+      "added": 11543,
+      "removed": 8368,
+      "added_ratio": 0.09946917601640728,
+      "removed_ratio": 0.0741377324556352,
       "limit": 0.5
     }
   },
   "sources": {
-    "abuseipdb": 116731,
+    "abuseipdb": 117208,
     "cinsscorecom": 15000
   },
   "invalid_entries": {
     "abuseipdb": 0,
     "cinsscorecom": 0
   },
-  "total_unique_ipv4": 122301,
-  "intersection": 9430,
-  "block_candidates": 9430,
-  "published_block": 9430,
-  "published_monitor": 112871,
+  "total_unique_ipv4": 124127,
+  "intersection": 8081,
+  "block_candidates": 8081,
+  "published_block": 8081,
+  "published_monitor": 116046,
   "excluded_by_manual_approval": 0,
-  "added_to_block_vs_previous": 1865,
-  "removed_from_block_vs_previous": 2258,
+  "added_to_block_vs_previous": 2153,
+  "removed_from_block_vs_previous": 3502,
   "ai_reviewed": 500,
   "ai_review_error": false,
   "ai_proposals": {
@@ -49,15 +49,15 @@
   "incremental_enabled": true,
   "incremental": {
     "bootstrap_baseline": false,
-    "review_budget_day": "2026-11-29",
+    "review_budget_day": "2026-11-30",
     "review_budget_used_before": 0,
-    "new_ips": 6860,
-    "changed_feed_membership": 4044,
+    "new_ips": 8141,
+    "changed_feed_membership": 5611,
     "new_c2": 0,
     "expired_cache": 0,
-    "pending_before_review": 54230,
+    "pending_before_review": 58553,
     "selected_today": 500,
-    "deferred_after_review": 53730
+    "deferred_after_review": 58053
   },
   "ai_cached_decisions_reapplied": 0,
   "ai_auto_promoted_to_block": 0,
@@ -72,17 +72,16 @@
     "failed": 0,
     "not_enriched": 450
   },
-  "shared_infrastructure_review_targets": 50,
-  "embedded_asn_annotations": 108894,
+  "shared_infrastructure_review_targets": 0,
+  "embedded_asn_annotations": 109248,
   "embedded_provider_tiers": {
-    "cloud_hosting": 24587,
-    "mixed_services": 5307,
-    "shared_cdn": 1241
+    "mixed_services": 5235,
+    "cloud_hosting": 24116,
+    "shared_cdn": 1245
   },
   "overlap_provider_tiers": {
-    "cloud_hosting": 3009,
-    "mixed_services": 1520,
-    "shared_cdn": 3
+    "cloud_hosting": 2829,
+    "mixed_services": 1145
   },
   "verified_shared_cdn_candidates": 0,
   "shared_infrastructure_downgraded_to_monitor": 0,
